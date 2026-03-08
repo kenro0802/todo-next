@@ -1,14 +1,14 @@
 :root {
-  --bg: #f5f7fa;
+  --bg: #eef2f7;
   --surface: #ffffff;
-  --surface2: #f0f2f5;
-  --border: #e1e5eb;
-  --text: #1a1d23;
-  --text2: #6b7280;
-  --text3: #9ca3af;
-  --primary: #4f46e5;
-  --primary-hover: #4338ca;
-  --primary-light: #ede9fe;
+  --surface2: #e8eef5;
+  --border: #c9d6e3;
+  --text: #1a2332;
+  --text2: #4a5568;
+  --text3: #8898aa;
+  --primary: #1a56db;
+  --primary-hover: #1645b0;
+  --primary-light: #dbeafe;
   --high: #ef4444;
   --medium: #f97316;
   --low: #22c55e;
@@ -16,31 +16,31 @@
   --medium-bg: #fff7ed;
   --low-bg: #f0fdf4;
   --danger: #ef4444;
-  --shadow: 0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.06);
-  --shadow-md: 0 4px 6px rgba(0,0,0,.07), 0 2px 4px rgba(0,0,0,.06);
-  --shadow-lg: 0 10px 15px rgba(0,0,0,.1), 0 4px 6px rgba(0,0,0,.05);
+  --shadow: 0 1px 3px rgba(26,86,219,.08), 0 1px 2px rgba(0,0,0,.06);
+  --shadow-md: 0 4px 6px rgba(26,86,219,.1), 0 2px 4px rgba(0,0,0,.06);
+  --shadow-lg: 0 10px 15px rgba(26,86,219,.12), 0 4px 6px rgba(0,0,0,.05);
   --radius: 10px;
   --radius-sm: 6px;
   --sidebar-w: 260px;
   --transition: .18s ease;
 }
 [data-theme="dark"] {
-  --bg: #0f1117;
-  --surface: #1a1d27;
-  --surface2: #22263a;
-  --border: #2e3347;
-  --text: #e8eaf0;
-  --text2: #9ea5b8;
-  --text3: #5c6480;
-  --primary: #6366f1;
-  --primary-hover: #818cf8;
-  --primary-light: #1e1b4b;
+  --bg: #0d1520;
+  --surface: #152035;
+  --surface2: #1c2d47;
+  --border: #243a56;
+  --text: #e2eaf4;
+  --text2: #8faabf;
+  --text3: #4d6a85;
+  --primary: #3b82f6;
+  --primary-hover: #60a5fa;
+  --primary-light: #1e3a5f;
   --high-bg: #2d1515;
   --medium-bg: #2d1e0a;
   --low-bg: #0d2818;
-  --shadow: 0 1px 3px rgba(0,0,0,.3);
-  --shadow-md: 0 4px 6px rgba(0,0,0,.25);
-  --shadow-lg: 0 10px 15px rgba(0,0,0,.35);
+  --shadow: 0 1px 3px rgba(0,0,0,.4);
+  --shadow-md: 0 4px 6px rgba(0,0,0,.3);
+  --shadow-lg: 0 10px 15px rgba(0,0,0,.45);
 }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body {
@@ -97,7 +97,7 @@ body {
 }
 .progress-fill {
   height: 100%;
-  background: linear-gradient(90deg, var(--primary), #818cf8);
+  background: linear-gradient(90deg, var(--primary), #60a5fa);
   border-radius: 99px;
   transition: width .4s ease;
 }

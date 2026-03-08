@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import type { Todo, Category, FilterType } from '@/types';
 
 interface Props {
@@ -13,11 +14,17 @@ interface Props {
   progressPct: number;
 }
 
-const NAV_ITEMS: { filter: FilterType; icon: string; label: string; key: keyof ReturnType<() => { all: number; today: number; upcoming: number; overdue: number; completed: number }> }[] = [
+const OverdueIcon = () => (
+  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style={{ color: '#ef4444', flexShrink: 0 }}>
+    <path d="M12 2L1 21h22L12 2zm0 3.5L21 20H3L12 5.5zm-1 5.5v5h2v-5h-2zm0 7v2h2v-2h-2z" />
+  </svg>
+);
+
+const NAV_ITEMS: { filter: FilterType; icon: ReactNode; label: string; key: keyof ReturnType<() => { all: number; today: number; upcoming: number; overdue: number; completed: number }> }[] = [
   { filter: 'all', icon: '📋', label: 'すべて', key: 'all' },
   { filter: 'today', icon: '☀️', label: '今日', key: 'today' },
   { filter: 'upcoming', icon: '📅', label: '近日中', key: 'upcoming' },
-  { filter: 'overdue', icon: '⚠️', label: '期限切れ', key: 'overdue' },
+  { filter: 'overdue', icon: <OverdueIcon />, label: '期限切れ', key: 'overdue' },
   { filter: 'completed', icon: '✅', label: '完了済み', key: 'completed' },
 ];
 
@@ -54,7 +61,7 @@ export default function Sidebar({
             data-filter={item.filter}
             onClick={() => onFilterChange(item.filter)}
           >
-            <span className="nav-icon">{item.icon}</span>
+            <span className="nav-icon" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}>{item.icon}</span>
             {item.label}
             <span className="nav-badge">{counts[item.key]}</span>
           </div>
